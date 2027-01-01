@@ -1,22 +1,38 @@
-# Marc
+# Hi, I'm Marc 👋
 
-Software developer and DevOps engineer. Most of what I build is private, these are the public bits.
+Software developer and DevOps engineer from Germany. I like being creative and building things. I run my own Kubernetes cluster at home, and I learn new languages by building something small in them. Sometimes it doesn't stay small.
+
+I also like playing chess and video games, and you can tell from the projects: there's a chess bot arena and a Minecraft admin panel below.
+
+I live with two cats, Professor and Captain. Neither of them reviews my code.
+
+Most of what I build is private, these are the public bits.
 
 ## Projects
 
+### [tmop](https://github.com/tekikaito/tmop)
+
+Task Manager OverPowered, and yes, the name is meant that way. A skinnable system monitor in Rust for Windows, Linux and macOS. Process tree, per-core CPU, GPU, disks and a Docker page, no telemetry. Downloads are on [tmop.dev](https://tmop.dev).
+
+### [kshows](https://github.com/tekikaito/kshows)
+
+I wanted to see how full my own cluster really is. kshows draws it as physical space: nodes as rectangles, pods sized by real usage vs. requests. Read-only, single Go binary.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/tekikaito/tmop"><img src="https://raw.githubusercontent.com/tekikaito/tmop/HEAD/docs/screenshots/summary.png" alt="tmop's Summary page on Windows"></a></td>
+    <td width="50%"><a href="https://github.com/tekikaito/kshows"><img src="https://raw.githubusercontent.com/tekikaito/kshows/HEAD/docs/view-actual.png" alt="kshows drawing the pods of each node by actual usage"></a></td>
+  </tr>
+</table>
+
+### More
+
 | Project | What it is |
 | --- | --- |
-| [**kshows**](https://github.com/tekikaito/kshows) | Shows a Kubernetes cluster as physical space: nodes as rectangles, pods sized by real usage vs. requests. Read-only, single Go binary. |
-| [**tmop**](https://github.com/tekikaito/tmop) | Task Manager OverPowered: a skinnable Windows system monitor in Rust. |
-| [**forge**](https://github.com/tekikaito/forge) | Offline-first, single-binary MCP runtime manager. |
-| [**stapler**](https://github.com/tekikaito/stapler) | PDF merging tool in Rust. |
-| [**mc-admin**](https://github.com/tekikaito/mc-admin) | Web UI for administering a Minecraft server over RCON and HTTP. |
-
-## Live
-
-| Project | What it is |
-| --- | --- |
-| [**Botmate**](https://botmate.dev) | Describe in a few sentences how your chess bot should play, then watch it take on other players' bots in the arena. |
+| [**shoulder**](https://github.com/tekikaito/shoulder) | Lets others watch your terminal live in theirs. Peer to peer, end-to-end encrypted, read-only. Rust. |
+| [**terminal-mod**](https://github.com/tekikaito/terminal-mod) | Puts a terminal beside the Claude Code chat, connected both ways. |
+| [**mc-admin**](https://github.com/tekikaito/mc-admin) | Web UI for administering a Minecraft server over RCON, made for my own server. Go and HTMX. |
+| [**Botmate**](https://botmate.dev) | Describe in a few sentences how your chess bot should play, then watch it take on other players' bots in the arena. Live. |
 
 ## AI
 
