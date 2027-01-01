@@ -16,12 +16,12 @@ Task Manager OverPowered, and yes, the name is meant that way. A skinnable syste
 
 ### [kshows](https://github.com/tekikaito/kshows)
 
-I wanted to see how full my own cluster really is. kshows draws it as physical space: nodes as rectangles, pods sized by real usage vs. requests. Read-only, single Go binary.
+I wanted to see how full my own cluster really is. kshows draws it as physical space: nodes as rectangles, pods as blocks sized by what they requested and filled up to what they really use. Pods over their request stand out, and so do the biggest idle reservations. Read-only, single Go binary.
 
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/tekikaito/tmop"><img src="https://raw.githubusercontent.com/tekikaito/tmop/HEAD/docs/screenshots/summary.png" alt="tmop's Summary page on Windows"></a></td>
-    <td width="50%"><a href="https://github.com/tekikaito/kshows"><img src="https://raw.githubusercontent.com/tekikaito/kshows/HEAD/docs/view-actual.png" alt="kshows drawing the pods of each node by actual usage"></a></td>
+    <td width="50%"><a href="https://github.com/tekikaito/kshows"><img src="https://raw.githubusercontent.com/tekikaito/kshows/HEAD/docs/view-actual.png" alt="kshows' Usage view: pods packed per node, each block filled to the level it uses"></a></td>
   </tr>
 </table>
 
